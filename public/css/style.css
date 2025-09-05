@@ -1,0 +1,164 @@
+body{
+    font-family: "Plus Jakarta Sans", serif !important; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+/* .navbar {
+    height: 5rem;
+    background-color: white;
+}
+.navbar-nav{
+    padding-right: 7rem;
+}
+.fa-airbnb{
+    font-size: 2rem;
+    color: #fe424d;
+    padding-left: 7rem;
+} */
+.nav-link{
+    color: #222222 !important;
+}
+.f-info-links a{
+    color: #222222;
+    text-decoration: none;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+.f-info{
+    text-align: center;
+    display: flex;
+    height: 8rem;
+    background-color: #ebebeb;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+
+}
+.f-info-links,.f-info-socials,.f-info-brand{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-info-socials i{
+    margin-right: 0.7rem;
+    font-size: 1.3rem;
+}
+
+/* Cards */
+
+.listing-card{
+    border: none !important;
+    margin-bottom:2rem ;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body {
+    padding: 0 !important;
+}
+
+.card-text p {
+    font-weight: 100 !important;
+}
+
+.listing-link{
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+/* Edit Page */
+.add-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+/* New Page */
+.edit-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/* Show page */
+.show-img{
+    height: 60vh;
+}
+
+.btns{
+    display: flex;
+}
+
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+#map { 
+    height: 400px;
+    width: 100vh;
+    border-radius: 10px;
+
+    }
+    #filters{
+        
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        position: sticky;
+        top: 5rem;
+        z-index: 2;
+        background-color: white;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        left: 0;
+        width: 100%;
+        padding-left: 5.5rem;
+       
+        
+      }
+      #filters a{
+        text-decoration: none;
+        color: inherit;
+        
+      }
+      .filter{
+       margin-left: 0.6rem;
+        margin-top: 1.7rem;
+        margin-bottom: 1rem;
+        opacity: 0.8;
+        width: 80px;
+        text-align: center;
+      }
+      .filter p{
+        font-size: 0.7rem;
+      }
+      .filter:hover{
+        opacity: 1;
+        cursor: pointer;
+      }
+      .tax-info{
+        display: none;
+        font-size: 0.8rem;
+      }
+      .tax-toggle{
+        margin-top: 15px;
+        margin-bottom: 1rem;
+        margin-left: 6rem;
+        border: 1px solid rgb(220, 211, 211);
+        height: 3.5rem;
+        border-radius: 1rem;
+        padding: 1rem;
+        display: flex;
+        align-items: center;
+      }
+ 
